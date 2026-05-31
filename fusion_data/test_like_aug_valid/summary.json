@@ -1,0 +1,41 @@
+{
+  "num_saved": 1199,
+  "num_candidates_kept": 8622,
+  "num_candidates_requested": 12000,
+  "crop_sizes": [
+    768,
+    1024,
+    1280,
+    1536
+  ],
+  "resize_to": 0,
+  "match_cols": [
+    "total_avg",
+    "adult_males_share_avg",
+    "subadult_males_share_avg",
+    "adult_females_share_avg",
+    "juveniles_share_avg",
+    "pups_share_avg"
+  ],
+  "filters": {
+    "min_total": 1.0,
+    "max_total": 220.0,
+    "max_juvenile_share": 0.65,
+    "min_adult_male_share": 0.0,
+    "focus_prob": 0.7
+  },
+  "gt_mean": {
+    "adult_males": 2.6413678065054214,
+    "subadult_males": 1.738949124270225,
+    "adult_females": 14.814845704753962,
+    "juveniles": 10.160967472894079,
+    "pups": 4.438698915763136
+  },
+  "gt_sum": {
+    "adult_males": 3167.0,
+    "subadult_males": 2085.0,
+    "adult_females": 17763.0,
+    "juveniles": 12183.0,
+    "pups": 5322.0
+  }
+}

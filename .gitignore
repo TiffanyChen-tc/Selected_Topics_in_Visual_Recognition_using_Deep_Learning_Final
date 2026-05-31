@@ -1,0 +1,13 @@
+# Ignore all CSV files
+*.csv
+
+# Ignore all image files
+*.jpg
+*.jpeg
+*.png
+
+# Ignore output folder
+output/
+
+make_test_like_aug_valid_crops.py
+test_aware_weighted_fusion.py

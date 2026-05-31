@@ -1,0 +1,10 @@
+__pycache__
+.idea
+.ipynb_checkpoints
+venv
+data/Train
+data/TrainDotted
+data/Test
+runs
+_runs
+/*.csv

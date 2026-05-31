@@ -6,6 +6,10 @@
 *.jpeg
 *.png
 
+*.rst
+*.txt
+!requirements.txt
+
 # Ignore output folder
 output/
 

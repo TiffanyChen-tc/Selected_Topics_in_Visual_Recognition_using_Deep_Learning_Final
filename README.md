@@ -292,6 +292,7 @@ Our final submitted result uses `train_image_aware_fusion_fast.py`, not this opt
 ---
 
 ## Performance Snapshot
+![Kaggle Rank Snapshot](https://github.com/TiffanyChen-tc/Selected_Topics_in_Visual_Recognition_using_Deep_Learning_Final/blob/525a13f0952a0c66e47abfa3f03cc4a61362a11b/rank_snapshot.png)
 
 ### Final Result
 
